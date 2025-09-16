@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "730562872137",
+    "project_id": "neighbor-help-app-a32l",
+    "storage_bucket": "neighbor-help-app-a32l.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:730562872137:android:b40c023aee52b6ef289098",
+        "android_client_info": {
+          "package_name": "com.munexa.neighborhelp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "730562872137-eies9uehqrg61duvn9g6vctbbb1c80nh.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDKyvZRC0TLo1wBrre6G2_R1oXsgOfoM6Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "730562872137-eies9uehqrg61duvn9g6vctbbb1c80nh.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

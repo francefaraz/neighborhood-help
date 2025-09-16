@@ -1,0 +1,27 @@
+
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "neighbor-help-app-a32l",
+          "appId": "1:730562872137:android:b40c023aee52b6ef289098",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "neighbor-help-app-a32l",
+          "configurations": {
+            "android": "1:730562872137:android:b40c023aee52b6ef289098",
+            "web": "1:730562872137:web:bd9dd04783f1d7ec289098"
+          }
+        }
+      }
+    }
+  },
+  "firestore": {
+    "rules": "firestore.rules",
+    "indexes": "firestore.indexes.json"
+  }
+}
